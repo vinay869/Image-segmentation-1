@@ -1,0 +1,8 @@
+Generated 19 November 2026 in the Gemini web app, one fresh chat per prompt, using the ten prompts in
+prompts.txt. Each prompt was sent with the prefix "Generate an image (photo, no text, single scene):" (photographic scenes)
+or "Generate an image (no text, single scene):" (drawing, watercolour and 3D render). Files are the "Download full size"
+JPEGs, renamed 01.jpeg to 10.jpeg in prompt order.
+Gemini returned an error message with no image three times for prompt 07 ("I seem to be encountering an error", "I encountered
+an error doing what you asked") and once for prompt 08 ("Sorry, something went wrong"); each was sent again unchanged in a new
+chat, and 08, 09 and 10 were generated before the final, successful attempt at 07. Every successful render was kept; none
+was discarded.

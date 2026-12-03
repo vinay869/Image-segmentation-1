@@ -1,0 +1,15 @@
+Konda Vinay: Gemini test-image prompts (one image per prompt, each in a fresh Gemini chat, no text, single scene).
+Purpose: qualitative check of the frozen, validation-selected model on unseen images. The study is about how well
+predicted outlines follow object edges, so the scenes stress thin parts, sharp silhouettes, soft or low-contrast edges and
+unusual styles, and together they contain all four classes.
+
+01 Realistic photo of a folding metal chair with thin legs standing alone on a plain white floor, side view.
+02 Realistic photo of a person with long wind-blown hair standing against a bright sky, backlit silhouette.
+03 Realistic photo of a red sports car parked in front of a glass shop window with reflections.
+04 Realistic photo of a round wall clock with a thin black rim on a patterned wallpaper, close-up.
+05 Realistic photo of a cafe terrace with bistro chairs whose curved backs overlap, two people seated, evening light.
+06 Foggy street at dawn, a person walking a bicycle past a parked car, edges softened by mist.
+07 Black-and-white line drawing of a person sitting on a wooden chair under a wall clock.
+08 Watercolour painting of a vintage car on a beach with a person standing next to it.
+09 Realistic photo of a station hall with a large clock hanging from the ceiling and many people walking, motion blur.
+10 Low-poly 3D render of a living room with an armchair, a person standing and a floor clock.
